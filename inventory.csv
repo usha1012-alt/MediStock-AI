@@ -1,0 +1,10 @@
+Facility,Medicine,Stock,Daily_Consumption,Days_To_Expiry,Reorder_Level,Lead_Time_Days,Distance_KM
+Facility A,Medicine X,100,20,180,80,7,5
+Facility A,Medicine Y,500,10,240,100,5,5
+Facility A,Medicine Z,60,15,25,80,6,5
+Facility B,Medicine X,400,15,210,100,7,12
+Facility B,Medicine Y,80,20,150,100,5,12
+Facility B,Medicine Z,300,10,300,80,6,12
+Facility C,Medicine X,50,10,120,70,4,20
+Facility C,Medicine Y,250,8,90,80,5,20
+Facility C,Medicine Z,100,5,12,40,6,20
