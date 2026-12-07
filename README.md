@@ -1,4 +1,4 @@
-# MediStock AI — Streamlit Web Application
+# PHARMANEX  AI — Streamlit Web Application
 
 A beginner-friendly educational prototype for medicine inventory and supply intelligence.
 
